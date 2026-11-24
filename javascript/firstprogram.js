@@ -6,7 +6,7 @@ console.log("Hello from terminal console")
                                 var        let         const 
     re-declare / re-define      true      false.       false
     re-assign.                  true      true         false
-    blockScope
+    blockScope                  false      true.       true
     functionscope               true       false.       false
 */
 
