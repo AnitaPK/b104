@@ -66,3 +66,53 @@ function countConsonents(){
     }
     resultElmt.textContent = consonentsCount
 }
+function reverseTheString(){
+    const str = inputParaElmt.value
+    revStr = ''
+
+    len = str.length
+
+    for(let i=len-1; i >= 0; i--){
+        revStr += str.charAt(i)
+    }
+    resultElmt.textContent = revStr
+}
+
+function checkPalindrom(){
+     const str = inputParaElmt.value
+    revStr = ''
+
+    len = str.length
+
+    for(let i=len-1; i >= 0; i--){
+        revStr += str.charAt(i)
+    }
+    if(str == revStr){
+        resultElmt.textContent = "Its Palindrom"
+    }else{
+        resultElmt.textContent = "Its Not Palinfrom"
+    }
+}
+function sortTheString(){
+    const str = inputParaElmt.value
+
+    sortedStr = ''
+    sortedStr = str.split(" ").sort().join(" ")
+
+
+    resultElmt.textContent = sortedStr
+
+}
+// 2, 6, 4, 8
+
+// 2, 4, 6, 8 
+// S G V K 
+// G K S V
+
+function ReverseStrNotWord(){
+    const str = inputParaElmt.value
+
+    revNoWord = str.split(" ").reverse().join(" ")
+
+    resultElmt.textContent = revNoWord
+}
